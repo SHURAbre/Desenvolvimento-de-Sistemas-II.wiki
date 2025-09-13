@@ -49,7 +49,7 @@ Tela Criar/Editar Rotina
 
     • Formulário com campos de título, descrição, data e hora;
     • Botão “Salvar”;
-***cole a imagem aq***
+<img width="1152" height="775" alt="Formulario-TG2" src="https://github.com/user-attachments/assets/1c770ea6-1df3-425a-8e73-2ac77feecd1c" />
 
 Tela Detalhes da Rotina 
 
