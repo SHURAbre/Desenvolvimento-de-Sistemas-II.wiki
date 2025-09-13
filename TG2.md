@@ -12,7 +12,7 @@ Segue a análise:
 
 Diagrama:
 
-<img width="221" height="679" alt="image" src="https://github.com/user-attachments/assets/9c0047ea-c7e8-408a-9260-fec6e6422bf5" />
+![Login TG2]("C:\Users\recup\OneDrive\Área de Trabalho\Mackenzie\DS2\Login-TG2.png")
 
 
 
