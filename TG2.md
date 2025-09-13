@@ -42,7 +42,8 @@ Tela Principal (Lista de Rotinas)
     • Exibe as rotinas cadastradas;
     • Botões para criar, editar e excluir rotinas;
     • Ícone de notificações;
-***cole a imagem aq***
+![Rotina-TG2](https://github.com/user-attachments/assets/09d81819-6ac3-43d2-b142-d50bc0ff2903)
+
 
 Tela Criar/Editar Rotina
 
