@@ -9,7 +9,11 @@ Segue a análise:
     • Cada Rotina pode ter várias Tarefas;
     • As Notificações estão vinculadas às rotinas, pois lembram o usuário sobre prazos;
 
-***DIAGRAMA***
+
+Diagrama:
+
+<img width="221" height="679" alt="image" src="https://github.com/user-attachments/assets/9c0047ea-c7e8-408a-9260-fec6e6422bf5" />
+
 
 
 Como a modelagem foi realizada:
@@ -33,28 +37,29 @@ As principais telas são:
 Tela de Login
 
     • Entrada de e-mail e senha, botão “Entrar” e link “Esqueci minha senha”;
+***cole a imagem aq***
 
 Tela Principal (Lista de Rotinas)
 
     • Exibe as rotinas cadastradas;
     • Botões para criar, editar e excluir rotinas;
     • Ícone de notificações;
+***cole a imagem aq***
 
 Tela Criar/Editar Rotina
 
     • Formulário com campos de título, descrição, data e hora;
     • Botão “Salvar”;
+***cole a imagem aq***
 
 Tela Detalhes da Rotina 
 
     • Mostra informações da rotina;
     • Lista de tarefas vinculadas;
     • Opção para marcar tarefa como concluída;
+***cole a imagem aq***
 
 Tela de Notificações
 
     • Exibe notificações pendentes e já visualizadas;
-
-Link/Imagens
-
-***IMAGEM***
+***cole a imagem aq***
