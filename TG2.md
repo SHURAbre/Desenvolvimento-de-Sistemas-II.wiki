@@ -12,6 +12,9 @@ Segue a análise:
 
 Diagrama:
 
+<img width="221" height="679" alt="image" src="https://github.com/user-attachments/assets/a97838b9-d777-4938-b09f-c1bb39b33e24" />
+
+
 
 Como a modelagem foi realizada:
 
