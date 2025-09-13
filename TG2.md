@@ -12,9 +12,6 @@ Segue a análise:
 
 Diagrama:
 
-<img width="777" height="830" alt="Login-TG2" src="https://github.com/user-attachments/assets/b323146f-8b6e-4373-8ee6-69ea5f78d172" />
-
-
 
 Como a modelagem foi realizada:
 
@@ -37,7 +34,8 @@ As principais telas são:
 Tela de Login
 
     • Entrada de e-mail e senha, botão “Entrar” e link “Esqueci minha senha”;
-!"C:\Users\recup\OneDrive\Área de Trabalho\Mackenzie\DS2\Login-TG2.png"
+<img width="777" height="830" alt="Login-TG2" src="https://github.com/user-attachments/assets/dccdcc27-04c7-46af-90e0-7d20d8c6e085" />
+
 
 Tela Principal (Lista de Rotinas)
 
