@@ -37,7 +37,7 @@ As principais telas são:
 Tela de Login
 
     • Entrada de e-mail e senha, botão “Entrar” e link “Esqueci minha senha”;
-***cole a imagem aq***
+"C:\Users\recup\OneDrive\Área de Trabalho\Mackenzie\DS2\Login-TG2.png"
 
 Tela Principal (Lista de Rotinas)
 
