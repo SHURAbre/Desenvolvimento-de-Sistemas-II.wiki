@@ -61,4 +61,4 @@ Tela Detalhes da Rotina
 Tela de Notificações
 
     • Exibe notificações pendentes e já visualizadas;
-***cole a imagem aq***
+<img width="1002" height="840" alt="Notificacao-TG2" src="https://github.com/user-attachments/assets/1e1e4f17-80c4-45f9-8e86-ae2646ac819d" />
