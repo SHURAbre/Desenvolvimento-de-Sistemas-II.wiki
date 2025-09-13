@@ -56,7 +56,7 @@ Tela Detalhes da Rotina
     • Mostra informações da rotina;
     • Lista de tarefas vinculadas;
     • Opção para marcar tarefa como concluída;
-***cole a imagem aq***
+<img width="762" height="778" alt="Agenda-TG2" src="https://github.com/user-attachments/assets/3f777117-ea64-495b-86ff-d10d5a5d6e0e" />
 
 Tela de Notificações
 
