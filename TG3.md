@@ -18,7 +18,7 @@ Requisitos Funcionais
 
     •    02 – O usuário deve poder editar rotina previamente cadastrada.
 
-    •    RF03 – O usuário deve poder excluir rotina do sistema.
+    •    03 – O usuário deve poder excluir rotina do sistema.
 
     •    04 – O usuário deve poder visualizar rotina cadastrada e seus detalhes.
 
