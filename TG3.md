@@ -12,7 +12,7 @@
 Este documento é o repositório de todos os requisitos do sistema Gerenciador de Rotinas, não documentados diretamente nos casos de uso.
 
 
-Requisitos Funcionais
+### Requisitos Funcionais
 
     •    01 – O usuário deve poder criar rotina, informando título, descrição, data e horário.
 
@@ -27,7 +27,7 @@ Requisitos Funcionais
     •    06 – O sistema deve enviar notificações de lembrete sobre rotinas programadas.
 
 
-Requisitos Não Funcionais
+### Requisitos Não Funcionais
 
 Segurança
 
