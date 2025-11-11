@@ -1,10 +1,10 @@
-TG4 - Modelos de interação com aplicação de padrões GRASP
+# TG4 - Modelos de interação com aplicação de padrões GRASP
 
-Diagrama do Caso de Uso Principal do Sistema:
+### Diagrama do Caso de Uso Principal do Sistema:
 
 <img width="943" height="414" alt="image" src="https://github.com/user-attachments/assets/6cd187bd-63c8-4f24-8cdb-6200361dc146" />
 
-Aplicação dos Padrões GRASP
+### Aplicação dos Padrões GRASP
 
 Controlador
 
