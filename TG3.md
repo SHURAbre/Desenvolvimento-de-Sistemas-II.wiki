@@ -1,13 +1,13 @@
-TG3 - Levantamento e especificação de requisitos
+# TG3 - Levantamento e especificação de requisitos
 
 
-Histórico de Revisões
+### Histórico de Revisões
 
 | Versão | Data     | Descrição                                   | Autor   |
 |--------|----------|---------------------------------------------|---------|
 | 1.0    | 28/09/25 | Primeira minuta. A ser refinada posteriormente | Danilo |
 
-Introdução
+### Introdução
 
 Este documento é o repositório de todos os requisitos do sistema Gerenciador de Rotinas, não documentados diretamente nos casos de uso.
 
