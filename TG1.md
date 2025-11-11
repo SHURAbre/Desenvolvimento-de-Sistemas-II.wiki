@@ -1,18 +1,18 @@
-Desenvolvimento de Sistemas II - TG1
+# TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
 
-1. Cenário de Negócio / Concepção
+### Cenário de Negócio / Concepção
 
 Problema ou oportunidade percebida:
 
 Muitas pessoas têm dificuldade em organizar suas rotinas diárias, o que resulta em perda de prazos, baixa produtividade e acúmulo de tarefas. A falta de um sistema simples e centralizado para auxiliar na gestão de atividades é um problema recorrente.
 
 
-Razão ou justificativa para esta demanda:
+### Razão ou justificativa para esta demanda:
 
 Um sistema de gerenciamento de rotinas pode ajudar os usuários a planejar suas atividades, definir prioridades e acompanhar seu progresso. Isso contribui para maior produtividade, redução de esquecimentos e melhor aproveitamento do tempo.
 
 
-Descrição sucinta do produto de software:
+### Descrição sucinta do produto de software:
 
 Será desenvolvido um sistema de gerenciamento de rotinas que permitirá ao usuário cadastrar, editar, excluir e visualizar rotinas, além de marcar tarefas como concluídas e receber notificações de lembrete.
 
@@ -26,7 +26,7 @@ Clientes, usuários e demais envolvidos/impactados:
     • Envolvidos: desenvolvedores, equipe de manutenção e suporte técnico.
 
 
-Principais critérios de qualidade para o produto:
+### Principais critérios de qualidade para o produto:
 
     • Usabilidade: interface simples e intuitiva.
 
@@ -39,7 +39,7 @@ Principais critérios de qualidade para o produto:
     • Segurança: proteção dos dados pessoais e rotinas cadastradas.
 
 
-2. Modelo de Caso de Uso
+### Modelo de Caso de Uso
 
 Identificação dos casos de uso por ator:
 
@@ -58,7 +58,7 @@ Ator principal: Usuário
     • Receber notificação
 
 
-Casos de uso resumidos:
+### Casos de uso resumidos:
 
     • Criar rotina: o usuário cadastra uma nova rotina preenchendo informações como título, descrição, data e horário.
 
@@ -71,7 +71,7 @@ Casos de uso resumidos:
     • Receber notificação: o sistema envia lembretes automáticos sobre rotinas próximas ao horário definido.
 
 
-Caso de uso completo (crítico)
+### Caso de uso completo (crítico)
 
 Caso de uso: Criar rotina
 
@@ -84,7 +84,7 @@ Caso de uso: Criar rotina
     • Pós-condições: A nova rotina estará disponível para visualização e edição.
 
 
-Fluxo principal
+### Fluxo principal
     
 O usuário seleciona a opção “Criar rotina”.
 O sistema exibe um formulário de cadastro.
@@ -93,12 +93,12 @@ O usuário confirma a criação.
 O sistema valida os dados e salva a rotina.
 O sistema confirma a criação com sucesso.
 
-Fluxos de exceção:
+### Fluxos de exceção:
 
     •    3a. Caso algum campo obrigatório não seja preenchido, o sistema exibe mensagem de erro e solicita correção.
 
     •    5a. Caso haja falha no salvamento, o sistema exibe mensagem de erro e orienta tentar novamente.
 
-Diagrama:
+### Diagrama:
 
 <img width="354" height="401" alt="image" src="https://github.com/user-attachments/assets/f6163ccc-2ef5-4eba-99e4-5fb34bd2e313" />
