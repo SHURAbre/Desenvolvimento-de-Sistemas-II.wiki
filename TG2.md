@@ -1,6 +1,6 @@
-TG2 – Modelagem de Negócio e Prototipação
+# TG2 – Modelagem de Negócio e Prototipação
 
-Modelo de Domínio:
+### Modelo de Domínio:
 
 A modelagem de domínio foi realizada a partir dos casos de uso identificados no TG1 e foram definidos os elementos centrais do sistema: Usuário, Rotina, Tarefa e Notificação.
 Segue a análise:
@@ -10,13 +10,13 @@ Segue a análise:
     • As Notificações estão vinculadas às rotinas, pois lembram o usuário sobre prazos;
 
 
-Diagrama:
+### Diagrama:
 
 <img width="221" height="679" alt="image" src="https://github.com/user-attachments/assets/a97838b9-d777-4938-b09f-c1bb39b33e24" />
 
 
 
-Como a modelagem foi realizada:
+### Como a modelagem foi realizada:
 
 A modelagem foi construída tomando como base os casos de uso definidos no TG1.
 
@@ -28,7 +28,7 @@ A modelagem foi construída tomando como base os casos de uso definidos no TG1.
     • Não foram utilizados padrões externos de análise, apenas a derivação direta dos casos de uso;
 
 
-Prototipação:
+### Prototipação:
 
 Com base nas interações do sistema, foram elaboradas telas em baixa fidelidade (wireframes) utilizando o Figma.
 
