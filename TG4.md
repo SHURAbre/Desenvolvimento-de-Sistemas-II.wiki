@@ -1,32 +1,37 @@
-# TG4 - Modelos de interação com aplicação de padrões GRASP
+# TG4 – Diagrama de Sequência de Projeto e Aplicação de GRASP
 
-### Diagrama do Caso de Uso Principal do Sistema:
+### Diagrama de Sequência (Projeto)
 
-<img width="943" height="414" alt="image" src="https://github.com/user-attachments/assets/6cd187bd-63c8-4f24-8cdb-6200361dc146" />
+O diagrama abaixo representa a execução do caso de uso “Criar Rotina” no nível de projeto, mostrando métodos e responsabilidades atribuídas segundo os padrões GRASP.
+
+<img width="668" height="472" alt="image" src="https://github.com/user-attachments/assets/55dbb21a-9ad9-46a6-be68-1d4d3b5fc559" />
 
 ### Aplicação dos Padrões GRASP
 
 Controlador
 
-- Aplicação: A classe ControladorDeRotinas atua como ponto central de controle das requisições feitas pelo usuário, intermediando a comunicação entre a interface e o serviço.
-- Motivo: Foi aplicada a responsabilidade de orquestrar o fluxo de criação de rotina, seguindo o padrão Controller, que define um objeto responsável por receber e coordenar requisições do sistema.
+A classe ControladorRotina recebe as requisições da interface, coordena o fluxo do caso de uso e aciona os objetos adequados. Atua como ponto central do processamento.
 
 Criador
 
-- Aplicação: O ServicoDeRotinas é responsável por criar instâncias da entidade Rotina, pois ele possui as informações necessárias para realizar essa operação.
-- Motivo: O padrão Creator foi aplicado para garantir que o objeto mais apto à criação de outro seja o responsável por fazê-lo, mantendo o encapsulamento e a coesão.
+O ControladorRotina cria instâncias de Rotina, pois recebe os dados da tela e inicia o processo de criação. Isso segue o padrão Creator.
 
-Especialista
+Especialista na Informação
 
-- Aplicação: O ServicoDeRotinas é quem realiza as validações e o processamento dos dados da rotina, pois possui o conhecimento necessário sobre as regras de negócio.
-- Motivo: O padrão Information Expert (Especialista) foi aplicado, atribuindo a responsabilidade ao objeto que detém as informações para executar a tarefa.
+A classe Rotina é responsável por validar seus próprios dados, pois possui as informações necessárias para isso.
 
 Alta Coesão
 
-- Aplicação: Cada classe possui responsabilidades bem definidas: a tela apenas exibe e coleta informações, o controlador coordena ações e o serviço executa a lógica de negócio.
-- Motivo: O padrão High Cohesion foi aplicado para manter o foco e a clareza de propósito em cada componente, reduzindo sobrecarga de responsabilidades.
+Cada classe desempenha apenas tarefas coerentes
+
+    •  A Tela exibe informações.
+    •  O Controlador coordena ações.
+    •  A Rotina executa lógica de negócio.
+    •  O DAO manipula dados persistentes.
 
 Baixo Acoplamento
 
-- Aplicação: As classes se comunicam através de interfaces bem definidas, sem depender diretamente das implementações internas umas das outras.
-- Motivo: O padrão Low Coupling foi aplicado para facilitar a manutenção, reuso e testabilidade do sistema.
+    •  O Controlador não acessa o banco diretamente; o DAO realiza a persistência.
+    •  A Rotina não conhece a tela.
+    •  A tela não conhece o DAO.
+    •  As dependências são minimizadas.
