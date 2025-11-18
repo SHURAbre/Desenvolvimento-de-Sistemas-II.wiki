@@ -1,4 +1,4 @@
-### TG6 – Descrição da Arquitetura do Sistema
+# TG6 – Descrição da Arquitetura do Sistema
 
 O sistema Gerenciador de Rotinas foi projetado utilizando uma arquitetura em camadas, que promove separação de responsabilidades e facilita a manutenção e evolução do sistema.
 
