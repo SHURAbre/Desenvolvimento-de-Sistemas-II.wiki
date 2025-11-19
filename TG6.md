@@ -12,4 +12,4 @@ Essa divisão em pacotes permite que as alterações em uma camada não afetem a
 
 ### Diagrama:
 
-<img width="636" height="480" alt="image" src="https://github.com/user-attachments/assets/d4ecfdc9-ec33-4f35-9a95-4ef960d87d87" />
+<img width="657" height="640" alt="image" src="https://github.com/user-attachments/assets/4303ef4b-aa68-4ad3-8647-86fc20f20112" />
